@@ -4,7 +4,8 @@
   "codeowners": ["@nickdesi"],
   "config_flow": true,
   "iot_class": "cloud_polling",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "documentation": "https://github.com/nickdesi/home-assistant-infoclimat",
+  "issue_tracker": "https://github.com/nickdesi/home-assistant-infoclimat/issues",
   "requirements": []
 }
