@@ -1,0 +1,7 @@
+{
+  "name": "Infoclimat",
+  "iot_class": "cloud_polling",
+  "render_readme": true,
+  "zip_release": false,
+  "country": "FR"
+}

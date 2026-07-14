@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer Infoclimat",
+        "description": "Veuillez entrer votre jeton d'API OpenData Infoclimat et l'identifiant de la station météo.",
+        "data": {
+          "token": "Jeton d'API (Token)",
+          "station_id": "Identifiant de Station (ID)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Échec de connexion à l'API d'Infoclimat.",
+      "invalid_auth": "Authentification échouée. Veuillez vérifier votre jeton d'API.",
+      "unknown": "Une erreur inattendue est survenue."
+    }
+  }
+}

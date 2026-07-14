@@ -1,0 +1,19 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Infoclimat",
+        "description": "Please enter your Infoclimat OpenData API token and weather station ID.",
+        "data": {
+          "token": "API Token",
+          "station_id": "Station ID"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Infoclimat API.",
+      "invalid_auth": "Authentication failed. Check your API token.",
+      "unknown": "Unexpected error occurred."
+    }
+  }
+}

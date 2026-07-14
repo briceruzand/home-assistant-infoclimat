@@ -1,0 +1,10 @@
+{
+  "domain": "infoclimat",
+  "name": "Infoclimat",
+  "codeowners": ["@nickdesi"],
+  "config_flow": true,
+  "iot_class": "cloud_polling",
+  "version": "1.0.0",
+  "documentation": "https://github.com/nickdesi/home-assistant-infoclimat",
+  "requirements": []
+}
